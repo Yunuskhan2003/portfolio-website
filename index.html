@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yunus Khan — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Boxicons for icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home">Mohd Yunus Khan</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <i class='bx bx-menu'></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#internships" class="nav-link">Internships</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">
+          <i class='bx bx-moon' id="themeIcon"></i>
+        </button>
+        <a class="cta" href="#contact">Hire / Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero container">
+    <div class="hero-left">
+      <h1>Hi, I’m <span class="accent">Mohd Yunus Khan</span></h1>
+      <p class="lead"><span id="typing"></span></p>
+      <p class="muted">B.Tech (CSE) student at Jamia Hamdard • Aspiring Software Engineer • Aspiring Full Stack Developer</p>
+      <div class="hero-cta">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn-outline" href="resume.pdf" download>Download Resume</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/yunuskhan2003/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+        <a href="https://github.com/yunuskhan2003" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+      </div>
+    </div>
+    <!-- <div class="hero-right"> -->
+    <!-- Simple profile SVG placeholder -->
+    <div class="hero-right">
+      <div class="avatar">
+        <img src="Photo.jpg" alt="Yunus Khan">
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>3rd Year</strong>
+          <span>B.Tech CSE</span>
+        </div>
+        <div class="stat">
+          <strong>2+</strong>
+          <span>Projects</span>
+        </div>
+        <div class="stat">
+          <strong>2</strong>
+          <span>Internships</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I am a B.Tech Computer Science student at Jamia Hamdard. I enjoy building clean and usable web interfaces, and learning full-stack development. I have experience with HTML, CSS, JavaScript, Python, and FastAPI. I like solving problems and building projects that help students.</p>
+        <ul class="about-list">
+          <li><strong>Education:</strong> B.Tech CSE — Jamia Hamdard</li>
+          <li><strong>Current:</strong> Front End Web Dev Internship — Edunet Foundation (IBM SkillsBuild)</li>
+          <li><strong>Previous:</strong> MICROSOFT AI Azure Internship (Edunet Foundation)</li>
+        </ul>
+      </div>
+      <!-- <div class="about-image">
+        <img src="Photo.jpg" alt="Yunus profile">
+      </div> -->
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <label>HTML &amp; CSS</label>
+        <div class="progress"><span style="width:90%"></span></div>
+      </div>
+      <div class="skill">
+        <label>JavaScript</label>
+        <div class="progress"><span style="width:80%"></span></div>
+      </div>
+      <div class="skill">
+        <label>React (learning)</label>
+        <div class="progress"><span style="width:50%"></span></div>
+      </div>
+      <div class="skill">
+        <label>Python &amp; FastAPI</label>
+        <div class="progress"><span style="width:70%"></span></div>
+      </div>
+      <div class="skill">
+        <label>SQL &amp; Databases</label>
+        <div class="progress"><span style="width:60%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+    <h2>Selected Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="card-head">
+          <h3>Interactive Portfolio</h3>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </div>
+        <p>A clean, responsive portfolio showcasing projects, skills, and contact details. Includes dark mode and smooth interactions.</p>
+        <div class="card-actions">
+          <a href="#" class="link" target="_blank">Live</a>
+          <a href="#" class="link" target="_blank">Code</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-head">
+          <h3>AI Chatbot for Student Support</h3>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>OpenAI</span></div>
+        </div>
+        <p>Backend chatbot to help students with common queries. Built with FastAPI and OpenAI APIs.</p>
+        <div class="card-actions">
+          <a href="#" class="link">Live</a>
+          <a href="#" class="link">Code</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="card-head">
+          <h3>Food Ordering System (SRS &amp; SDD)</h3>
+          <div class="tags"><span>Design</span><span>DBMS</span></div>
+        </div>
+        <p>Design documents and a prototype for an online food ordering platform—includes ER diagrams and schema design.</p>
+        <div class="card-actions">
+          <a href="#" class="link">Docs</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section id="internships" class="section container">
+    <h2>Internships &amp; Certifications</h2>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <img src="download.png" alt="Edunet">
+        <div>
+          <h4>Front End Web Development </h4>
+          <h4>EDUNET FOUNDATION</h4>
+          <p>21 Aug 2025 — 2 Oct 2025</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <img src="download.png" alt="AICTE">
+        <div>
+          <h4>AI Azure Internship</h4>
+          <h4>EDUNET FOUNDATION</h4>
+          <p>May 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <p>If you want to collaborate, hire, or say hi — send a message.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:mohdyunuskhan8668@gmail.com">mohdyunuskhan8668@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yunuskhan2003/" target="_blank">Link</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/yunuskhan2003" target="_blank">Link</a></li>
+        </ul>
+      </div>
+      <form class="contact-form" action="mailto:mohdyunuskhan8668@gmail.com" method="post" enctype="text/plain">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Yunus Khan — Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
